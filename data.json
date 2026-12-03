@@ -1,0 +1,101 @@
+{
+  "admin": null,
+  "accounts": [
+    {
+      "account_no": "567083098519",
+      "name": "Tanish",
+      "dob": "14-01-2000",
+      "contact": "9893484499",
+      "email": "tanish@gmail.com",
+      "type": "Savings",
+      "status": "Active",
+      "opened": "03-12-2026",
+      "balance": "500.00",
+      "history": [
+        {
+          "id": "TXNDD2010AF",
+          "time": "03-12-2026 01:24:00",
+          "type": "Opening Deposit",
+          "sign": 1,
+          "amount": "500.00",
+          "balance_after": "500.00",
+          "note": ""
+        }
+      ],
+      "pin_salt": "bfe563599293cd69a49358ff865dd446",
+      "pin_hash": "8f64768ebcb8a940460907d0fa08c83240cd93ad6829571bc1e8bd4d22d46235"
+    },
+    {
+      "account_no": "993555513673",
+      "name": "Arnav",
+      "dob": "01-01-2000",
+      "contact": "9893484499",
+      "email": "Arnav@gmail.com",
+      "type": "Savings",
+      "status": "Active",
+      "opened": "03-12-2026",
+      "balance": "500.00",
+      "history": [
+        {
+          "id": "TXNEB10636D",
+          "time": "03-12-2026 01:25:13",
+          "type": "Opening Deposit",
+          "sign": 1,
+          "amount": "500.00",
+          "balance_after": "500.00",
+          "note": ""
+        }
+      ],
+      "pin_salt": "b46b810ede1427a71227c6d9a5b92b6a",
+      "pin_hash": "3102868bf488d960fc0ae6c72b52cbbd9cdd354d35f493136878c5678070529c"
+    },
+    {
+      "account_no": "995122113005",
+      "name": "Tejasva Raghuwanshi",
+      "dob": "13-09-2000",
+      "contact": "9893484499",
+      "email": "tejasvaraghuvanshi@gmail.com",
+      "type": "Savings",
+      "status": "Active",
+      "opened": "03-12-2026",
+      "balance": "500.00",
+      "history": [
+        {
+          "id": "TXNF5E4347E",
+          "time": "03-12-2026 01:29:02",
+          "type": "Opening Deposit",
+          "sign": 1,
+          "amount": "500.00",
+          "balance_after": "500.00",
+          "note": ""
+        }
+      ],
+      "pin_salt": "3d37baa39ae57d354a2a68ecb5cb8f5d",
+      "pin_hash": "d70ed22.78185e82ff4a8799b75d68e11578d05beeddba528039f9cefb6aa4a3e"
+    },
+    {
+      "account_no": "662883034357",
+      "name": "Tejasva Raghuwanshi",
+      "dob": "01-01-2000",
+      "contact": "9848434499",
+      "email": "tejasvaraghuvanshi@gmail.com",
+      "type": "Savings",
+      "status": "Active",
+      "opened": "03-12-2026",
+      "balance": "500.00",
+      "history": [
+        {
+          "id": "TXNCED51DBF",
+          "time": "03-12-2026 15:36:02",
+          "type": "Opening Deposit",
+          "sign": 1,
+          "amount": "500.00",
+          "balance_after": "500.00",
+          "note": ""
+        }
+      ],
+      "pin_salt": "7589c620827586c5eaf663c530b9f608",
+      "pin_hash": "15375d7217e0043034a551fe9468870b68f113481c8aef2ff7aa9ec151bc48b1"
+    }
+  ]
+}
